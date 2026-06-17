@@ -1,6 +1,6 @@
 # BhuMe Boundary Take-Home — Submission
 
-**Zen (Swarup Baidya)** · Vadnerbhairav village (Nashik) · See `transcripts/` for the full reasoning trace with Claude.
+**Rishab Mohapatra** · Vadnerbhairav village (Nashik) · See `transcripts/` for the full reasoning trace with Claude.
 
 > **What this submits.** A method that turns one village bundle (`input.geojson` + `imagery.tif`
 > + `boundaries.tif`) into a contract-shaped `predictions.geojson`, with per-plot status

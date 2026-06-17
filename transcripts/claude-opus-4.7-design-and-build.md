@@ -6,7 +6,7 @@
 
 ---
 
-## Turn 1 — Zen
+## Turn 1 — Rishab Mohapatra
 
 *[Uploaded 18 screenshots of the BhuMe assignment website: the Understand page (cadastral
 drift explanation, two-kinds-of-wrong, what-you're-given files, glossary), the Playground
@@ -176,7 +176,7 @@ those choices should be data-driven, not guessed.
 
 ---
 
-## Turn 3 — Zen
+## Turn 3 — Rishab Mohapatra
 
 *[Uploaded 14 files: `boundaries.tif` (16 MB), `imagery.tif` (14 MB), `input.geojson`
 (2.3 MB), starter-kit Python files (`__init__.py`, `score.py`, `io.py`, `baseline.py`,
